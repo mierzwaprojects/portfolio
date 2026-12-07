@@ -26,10 +26,10 @@
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
-    "@rubrica/mcp": "^2.2.0",
+    "@rubrica/mcp": "^2.2.1",
     "@types/node": "^22.0.0",
     "@types/react": "^19.2.0",
-    "create-rubrica": "^2.3.0",
+    "create-rubrica": "^2.3.1",
     "typescript": "^5.9.0"
   },
   "pnpm": {
