@@ -20,6 +20,8 @@ import type * as rubrica_commerce from "../rubrica/commerce.js";
 import type * as rubrica_contacts from "../rubrica/contacts.js";
 import type * as rubrica_contractTemplates from "../rubrica/contractTemplates.js";
 import type * as rubrica_faq from "../rubrica/faq.js";
+import type * as rubrica_mcp from "../rubrica/mcp.js";
+import type * as rubrica_mcpNode from "../rubrica/mcpNode.js";
 import type * as rubrica_media from "../rubrica/media.js";
 import type * as rubrica_pages from "../rubrica/pages.js";
 import type * as rubrica_panel from "../rubrica/panel.js";
@@ -61,6 +63,8 @@ declare const fullApi: ApiFromModules<{
   "rubrica/contacts": typeof rubrica_contacts;
   "rubrica/contractTemplates": typeof rubrica_contractTemplates;
   "rubrica/faq": typeof rubrica_faq;
+  "rubrica/mcp": typeof rubrica_mcp;
+  "rubrica/mcpNode": typeof rubrica_mcpNode;
   "rubrica/media": typeof rubrica_media;
   "rubrica/pages": typeof rubrica_pages;
   "rubrica/panel": typeof rubrica_panel;
@@ -110,4 +114,6 @@ export declare const internal: FilterApi<
   FunctionReference<any, "internal">
 >;
 
-export declare const components: {};
+export declare const components: {
+  mcp: import("@convex-dev/mcp/_generated/component.js").ComponentApi<"mcp">;
+};
