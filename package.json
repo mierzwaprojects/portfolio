@@ -35,6 +35,9 @@
   "pnpm": {
     "overrides": {
       "tailwindcss>nanoid": "3.3.7"
+    },
+    "patchedDependencies": {
+      "@rubrica/core": "patches/@rubrica__core.patch"
     }
   }
 }
