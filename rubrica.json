@@ -1,6 +1,6 @@
 {
   "rubrica": 2,
-  "version": "2.4.0",
+  "version": "2.5.0",
   "tipo": "pessoal",
   "tema": "cyberpunk",
   "identidade": {
@@ -67,5 +67,10 @@
   "telemetria": {
     "projeto": "ace60938-8df2-4403-b7e3-4e1dde54dacc",
     "ativa": true
+  },
+  "auth": {
+    "mode": "gatekey",
+    "issuer": "https://auth.mmlo.app/t/mmlo",
+    "clientId": "portfolio"
   }
 }
