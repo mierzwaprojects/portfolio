@@ -6,7 +6,6 @@ settings:
 
 overrides:
   tailwindcss>nanoid: 3.3.7
-  '@rubrica/core': file:vendor/rubrica-core-main-933389a.tgz
 
 importers:
 
@@ -25,11 +24,11 @@ importers:
         specifier: 0.1.0-alpha.7
         version: 0.1.0-alpha.7(convex@1.51.1(react@19.2.5))(hono@4.13.17)(prettier@3.8.3)(react@19.2.5)(typescript@5.9.3)(zod@4.6.7)
       '@rubrica/core':
-        specifier: file:vendor/rubrica-core-main-933389a.tgz
-        version: file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))
+        specifier: ^2.7.0
+        version: 2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))
       '@rubrica/theme-cyberpunk':
         specifier: ^2.2.0
-        version: 2.2.0(@rubrica/core@file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)
+        version: 2.2.0(@rubrica/core@2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)
       '@vercel/analytics':
         specifier: ^2.0.1
         version: 2.0.1(react@19.2.5)
@@ -50,8 +49,8 @@ importers:
         version: 19.2.5(react@19.2.5)
     devDependencies:
       '@rubrica/mcp':
-        specifier: file:vendor/rubrica-mcp-main-933389a.tgz
-        version: file:vendor/rubrica-mcp-main-933389a.tgz(convex@1.51.1(react@19.2.5))(hono@4.13.17)(prettier@3.8.3)(react@19.2.5)(typescript@5.9.3)(zod@4.6.7)
+        specifier: ^2.5.0
+        version: 2.5.0(convex@1.51.1(react@19.2.5))(hono@4.13.17)(prettier@3.8.3)(react@19.2.5)(typescript@5.9.3)(zod@4.6.7)
       '@types/node':
         specifier: ^22.0.0
         version: 22.20.5
@@ -1324,9 +1323,8 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@rubrica/core@file:vendor/rubrica-core-main-933389a.tgz':
-    resolution: {integrity: sha512-mMxERU64GDZD1emHQOlBB6Wc2wZ35hC+WH5aWlwa9fNqtz4nmrIEQSqoAHatkGeC+NiexsNqz6g518fprlfBbA==, tarball: file:vendor/rubrica-core-main-933389a.tgz}
-    version: 2.6.0
+  '@rubrica/core@2.7.0':
+    resolution: {integrity: sha512-i+FPW4W0uVHGOhDpD7NaYx/aJ6ASp09evDVtolM+q6XgpppIifmo/7N3VNfU33n9s7Yi14e0ybvM2zl1mvLABQ==}
     peerDependencies:
       '@astrojs/react': ^7.1.4
       '@auth/core': ^0.41.3
@@ -1336,9 +1334,8 @@ packages:
       react: ^19.2.0
       react-dom: ^19.2.0
 
-  '@rubrica/mcp@file:vendor/rubrica-mcp-main-933389a.tgz':
-    resolution: {integrity: sha512-cH+XC8FGrcVowhmc0eE5qHxBuw9u8skmuOEE9SD8bayJILeZ5YJtblrFlYGUkVRNL2sSmx9cZWJxkSzzZCpxLQ==, tarball: file:vendor/rubrica-mcp-main-933389a.tgz}
-    version: 2.4.0
+  '@rubrica/mcp@2.5.0':
+    resolution: {integrity: sha512-zkLyowSTZawlEWxi9pzWkvW1X8WhtPTPMtCFEGe0OqHfVhTgxLqwSspOYX/goFVmZcuYRtf4lOxCGe7Sywqsyw==}
     engines: {node: '>=22.23.4'}
     hasBin: true
     peerDependencies:
@@ -1346,14 +1343,12 @@ packages:
 
   '@rubrica/theme-cyberpunk@2.2.0':
     resolution: {integrity: sha512-et4EV/HvSdlb+w64POrfspbmFoZN24ZpxXNFhxRmnzosMCawXD1kTKxrO0w/Ig4xq6W5lYjljaMtKkI/aGyC9Q==}
-    version: 2.2.0
     peerDependencies:
       '@rubrica/core': ^2.3.0
       react: ^19.2.0
 
   '@rubrica/theme-padrao@2.2.0':
     resolution: {integrity: sha512-HQEMzF+D4hZaQN1LKBYFs31Vr5NBPGwVCw2FBoC1b7V3k9UVtlYu1syWT6p8IUjo4a/r91OSzZLSODk+pkFttg==}
-    version: 2.2.0
     peerDependencies:
       '@rubrica/core': ^2.3.0
       react: ^19.2.0
@@ -4093,7 +4088,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@rubrica/core@file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))':
+  '@rubrica/core@2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))':
     dependencies:
       '@astrojs/react': 7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1)
       '@auth/core': 0.41.3
@@ -4126,7 +4121,7 @@ snapshots:
       - '@types/react-dom'
       - vite
 
-  '@rubrica/mcp@file:vendor/rubrica-mcp-main-933389a.tgz(convex@1.51.1(react@19.2.5))(hono@4.13.17)(prettier@3.8.3)(react@19.2.5)(typescript@5.9.3)(zod@4.6.7)':
+  '@rubrica/mcp@2.5.0(convex@1.51.1(react@19.2.5))(hono@4.13.17)(prettier@3.8.3)(react@19.2.5)(typescript@5.9.3)(zod@4.6.7)':
     dependencies:
       '@convex-dev/mcp': 0.1.0-alpha.7(convex@1.51.1(react@19.2.5))(hono@4.13.17)(prettier@3.8.3)(react@19.2.5)(typescript@5.9.3)(zod@4.6.7)
       '@modelcontextprotocol/sdk': 1.32.2(zod@4.6.7)
@@ -4142,15 +4137,15 @@ snapshots:
       - typescript
       - zod
 
-  '@rubrica/theme-cyberpunk@2.2.0(@rubrica/core@file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)':
+  '@rubrica/theme-cyberpunk@2.2.0(@rubrica/core@2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)':
     dependencies:
-      '@rubrica/core': file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))
-      '@rubrica/theme-padrao': 2.2.0(@rubrica/core@file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)
+      '@rubrica/core': 2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))
+      '@rubrica/theme-padrao': 2.2.0(@rubrica/core@2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)
       react: 19.2.5
 
-  '@rubrica/theme-padrao@2.2.0(@rubrica/core@file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)':
+  '@rubrica/theme-padrao@2.2.0(@rubrica/core@2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1)))(react@19.2.5)':
     dependencies:
-      '@rubrica/core': file:vendor/rubrica-core-main-933389a.tgz(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))
+      '@rubrica/core': 2.7.0(@astrojs/react@7.1.4(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(esbuild@0.27.7)(jiti@2.7.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(tsx@4.21.0)(yaml@2.9.1))(@auth/core@0.41.3)(@convex-dev/auth@0.0.96(@auth/core@0.41.3)(convex@1.51.1(react@19.2.5))(react@19.2.5))(@floating-ui/dom@1.7.6)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@types/node@22.20.5)(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(astro@7.4.7(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))(convex@1.51.1(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(vite@8.3.6(@types/node@22.20.5)(esbuild@0.27.7)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.9.1))
       react: 19.2.5
 
   '@shikijs/core@4.6.0':
